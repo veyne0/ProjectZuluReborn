@@ -1,0 +1,14 @@
+Project Zulu: Reborn
+A NeoForge 1.21.1 port/derivative of Project Zulu.
+
+Original Project Zulu:
+  Copyright 2012 Tarion
+  Author credits: Tarion, Crudedragos
+  Licensed under the Apache License, Version 2.0.
+
+This project contains modified source code, textures, models, sounds,
+structure designs and other assets derived from Project Zulu. Changes were
+made for Minecraft 1.21.1 / NeoForge, including updated registries, entity
+and block models, data-driven structures, recipes and other resources.
+
+The full license text is provided in the LICENSE file.
