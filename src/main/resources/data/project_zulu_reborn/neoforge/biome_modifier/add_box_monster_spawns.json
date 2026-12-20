@@ -1,0 +1,12 @@
+{
+  "type": "neoforge:add_spawns",
+  "biomes": "#project_zulu_reborn:spawns/box_monster",
+  "spawners": [
+    {
+      "type": "project_zulu_reborn:box_monster",
+      "weight": 1,
+      "minCount": 1,
+      "maxCount": 1
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "type": "neoforge:add_spawns",
+  "biomes": "#project_zulu_reborn:spawns/mummy",
+  "spawners": [
+    {
+      "type": "project_zulu_reborn:mummy",
+      "weight": 5,
+      "minCount": 1,
+      "maxCount": 2
+    }
+  ]
+}

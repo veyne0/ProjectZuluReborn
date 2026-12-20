@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "project_zulu_reborn:palm_log",
+    "project_zulu_reborn:palm_plank",
+    "project_zulu_reborn:palm_slab",
+    "project_zulu_reborn:palm_stairs"
+  ]
+}

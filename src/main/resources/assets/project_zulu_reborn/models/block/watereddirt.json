@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "top": "project_zulu_reborn:block/watereddirt_top",
+    "bottom": "project_zulu_reborn:block/watereddirt_top",
+    "side": "project_zulu_reborn:block/watereddirt_side"
+  }
+}

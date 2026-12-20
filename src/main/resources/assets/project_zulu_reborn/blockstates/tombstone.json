@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "project_zulu_reborn:block/tombstone"
+    },
+    "facing=east": {
+      "model": "project_zulu_reborn:block/tombstone",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "project_zulu_reborn:block/tombstone",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "project_zulu_reborn:block/tombstone",
+      "y": 270
+    }
+  }
+}

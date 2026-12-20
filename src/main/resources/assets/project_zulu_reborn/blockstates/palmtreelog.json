@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "axis=x": {
+      "model": "project_zulu_reborn:block/palmtreelog_horizontal",
+      "x": 90,
+      "y": 90
+    },
+    "axis=y": {
+      "model": "project_zulu_reborn:block/palmtreelog"
+    },
+    "axis=z": {
+      "model": "project_zulu_reborn:block/palmtreelog_horizontal",
+      "x": 90
+    }
+  }
+}

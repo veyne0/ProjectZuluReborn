@@ -1,0 +1,58 @@
+{
+  "variants": {
+    "variant=0": {
+      "model": "project_zulu_reborn:block/mobskulls_redfinch"
+    },
+    "variant=1": {
+      "model": "project_zulu_reborn:block/mobskulls_crocodile"
+    },
+    "variant=2": {
+      "model": "project_zulu_reborn:block/mobskulls_armadillo"
+    },
+    "variant=3": {
+      "model": "project_zulu_reborn:block/mobskulls_blackbear"
+    },
+    "variant=4": {
+      "model": "project_zulu_reborn:block/mobskulls_brownbear"
+    },
+    "variant=5": {
+      "model": "project_zulu_reborn:block/mobskulls_polarbear"
+    },
+    "variant=6": {
+      "model": "project_zulu_reborn:block/mobskulls_beaver"
+    },
+    "variant=7": {
+      "model": "project_zulu_reborn:block/mobskulls_boar"
+    },
+    "variant=8": {
+      "model": "project_zulu_reborn:block/mobskulls_giraffe"
+    },
+    "variant=9": {
+      "model": "project_zulu_reborn:block/mobskulls_gorilla"
+    },
+    "variant=10": {
+      "model": "project_zulu_reborn:block/mobskulls_lizard"
+    },
+    "variant=11": {
+      "model": "project_zulu_reborn:block/mobskulls_mammoth"
+    },
+    "variant=12": {
+      "model": "project_zulu_reborn:block/mobskulls_ostrich"
+    },
+    "variant=13": {
+      "model": "project_zulu_reborn:block/mobskulls_penguin"
+    },
+    "variant=14": {
+      "model": "project_zulu_reborn:block/mobskulls_rhino"
+    },
+    "variant=15": {
+      "model": "project_zulu_reborn:block/mobskulls_treeent"
+    },
+    "variant=16": {
+      "model": "project_zulu_reborn:block/mobskulls_vulture"
+    },
+    "variant=17": {
+      "model": "project_zulu_reborn:block/mobskulls_elephant"
+    }
+  }
+}

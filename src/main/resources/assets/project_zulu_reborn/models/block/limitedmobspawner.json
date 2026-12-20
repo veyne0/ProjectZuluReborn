@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/spawner",
+  "textures": {
+    "all": "project_zulu_reborn:block/limitedmobspawner"
+  }
+}

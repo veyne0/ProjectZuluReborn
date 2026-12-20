@@ -1,0 +1,22 @@
+{
+  "structures": [
+    {
+      "structure": "project_zulu_reborn:pyramid",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "spacing": 32,
+    "separation": 12,
+    "salt": 142002,
+    "spread_type": "linear",
+    "locate_offset": [
+      0,
+      0,
+      0
+    ],
+    "frequency": 1.0,
+    "frequency_reduction_method": "default"
+  }
+}

@@ -1,0 +1,65 @@
+pluginManagement {
+    repositories {
+        // 国内 Gradle 插件镜像（ModDevGradle、foojay toolchain 插件等）
+        maven { url = 'https://mirrors.cloud.tencent.com/nexus/repository/gradle-plugins/' }
+        maven { url = 'https://maven.aliyun.com/repository/gradle-plugin' }
+    }
+}
+
+plugins {
+    id 'org.gradle.toolchains.foojay-resolver-convention' version '1.0.0'
+}
+
+dependencyResolutionManagement {
+    // 统一使用 settings 里的国内仓库，忽略项目里可能被插件添加的官方仓库
+    repositoriesMode.set(RepositoriesMode.PREFER_SETTINGS)
+    repositories {
+        // BMCLAPI 的国内镜像：NeoForge / NeoForm / FML 等
+        maven {
+            name = 'BMCLAPI-QLU'
+            url = 'https://mirrors.qlu.edu.cn/bmclapi/'
+        }
+        maven {
+            name = 'BMCLAPI'
+            url = 'https://bmclapi2.bangbang93.com/maven/'
+        }
+        // Minecraft 原版依赖库的国内镜像（BMCLAPI 的 libraries 镜像）
+        maven {
+            name = 'BMCLAPI-Libraries'
+            url = 'https://bmclapi2.bangbang93.com/libraries/'
+        }
+        // Maven Central 的国内镜像
+        maven {
+            name = 'Tencent-Maven'
+            url = 'https://mirrors.cloud.tencent.com/nexus/repository/maven-public/'
+        }
+        maven {
+            name = 'Aliyun-Maven'
+            url = 'https://maven.aliyun.com/repository/public'
+        }
+        // GeckoLib 官方仓库（阿里云/腾讯云镜像均未收录 GeckoLib）
+        maven {
+            name = 'GeckoLib'
+            url = 'https://dl.cloudsmith.io/public/geckolib3/geckolib/maven/'
+        }
+        // 以下两个仓库仅用于国内镜像缺失的少量 NeoForged 构件
+        // （例如 neoform-runtime、FML 的 POM 元数据、minecraft-dependencies）
+        maven {
+            name = 'ForgeCDN-MojangMeta'
+            url = 'https://neoforged.forgecdn.net/mojang-meta/'
+            content {
+                includeModule('net.neoforged', 'minecraft-dependencies')
+            }
+        }
+        maven {
+            name = 'ForgeCDN'
+            url = 'https://neoforged.forgecdn.net/releases/'
+        }
+        maven {
+            name = 'NeoForged'
+            url = 'https://maven.neoforged.net/releases/'
+        }
+    }
+}
+
+rootProject.name = 'ProjectZuluReborn'

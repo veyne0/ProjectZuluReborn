@@ -1,0 +1,20 @@
+{
+  "mummy_hurt": {
+    "subtitle": "subtitles.project_zulu_reborn.mummy_hurt",
+    "sounds": [
+      "project_zulu_reborn:mob/mummyroar"
+    ]
+  },
+  "haunted_armor_hurt": {
+    "subtitle": "subtitles.project_zulu_reborn.haunted_armor_hurt",
+    "sounds": [
+      "project_zulu_reborn:mob/haunted_armor_hurt"
+    ]
+  },
+  "box_monster_hurt": {
+    "subtitle": "subtitles.project_zulu_reborn.box_monster_hurt",
+    "sounds": [
+      "project_zulu_reborn:mob/mimicliving"
+    ]
+  }
+}

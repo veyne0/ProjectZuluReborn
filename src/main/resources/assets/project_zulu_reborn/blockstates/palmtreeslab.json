@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "project_zulu_reborn:block/palmtreeslab"
+    },
+    "type=double": {
+      "model": "project_zulu_reborn:block/palmtreeplank"
+    },
+    "type=top": {
+      "model": "project_zulu_reborn:block/palmtreeslab_top"
+    }
+  }
+}

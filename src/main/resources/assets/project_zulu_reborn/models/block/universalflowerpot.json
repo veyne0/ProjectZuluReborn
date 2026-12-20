@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/flower_pot",
+  "textures": {
+    "particle": "project_zulu_reborn:block/universalflowerpot",
+    "flowerpot": "project_zulu_reborn:block/universalflowerpot",
+    "dirt": "minecraft:block/dirt"
+  }
+}

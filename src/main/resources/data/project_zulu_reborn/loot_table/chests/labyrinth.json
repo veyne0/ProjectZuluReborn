@@ -1,0 +1,45 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": 3,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "project_zulu_reborn:jasper",
+          "weight": 3
+        },
+        {
+          "type": "minecraft:item",
+          "name": "project_zulu_reborn:spikes",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:item",
+          "name": "project_zulu_reborn:tombstone",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:iron_ingot",
+          "weight": 5
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:gold_ingot",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:bone",
+          "weight": 4
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:string",
+          "weight": 4
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "end": "project_zulu_reborn:block/palmtreelog",
+    "side": "project_zulu_reborn:block/palmtreelog"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "type": "neoforge:add_spawns",
+  "biomes": "#project_zulu_reborn:spawns/haunted_armor",
+  "spawners": [
+    {
+      "type": "project_zulu_reborn:haunted_armor",
+      "weight": 3,
+      "minCount": 1,
+      "maxCount": 1
+    }
+  ]
+}

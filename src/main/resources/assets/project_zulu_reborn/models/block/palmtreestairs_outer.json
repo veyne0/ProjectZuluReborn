@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/outer_stairs",
+  "textures": {
+    "bottom": "project_zulu_reborn:block/palmtreeplank",
+    "top": "project_zulu_reborn:block/palmtreeplank",
+    "side": "project_zulu_reborn:block/palmtreeplank"
+  }
+}
