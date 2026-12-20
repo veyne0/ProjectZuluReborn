@@ -1,5 +1,5 @@
-# 模组元数据模板。
-# 构建时会用 gradle.properties 中的值替换占位符。
+# Mod metadata template. ASCII-only so Gradle ProcessResources charset never alters it.
+# Build-time values are substituted from gradle.properties.
 modLoader="javafml"
 loaderVersion="${loader_version_range}"
 license="${mod_license}"
@@ -11,7 +11,7 @@ displayName="${mod_name}"
 #authors=""
 #logoFile="project_zulu_reborn.png"
 description='''
-Project Zulu: Reborn — NeoForge 1.21.1 模组开发工程。
+Project Zulu: Reborn - NeoForge 1.21.1 mod.
 '''
 
 [[dependencies.${mod_id}]]

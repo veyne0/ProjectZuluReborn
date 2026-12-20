@@ -56,7 +56,7 @@ public class mummy extends PathfinderMob implements GeoEntity {
 
     @Override
     protected SoundEvent getHurtSound(DamageSource source) {
-        return entity_sound.ModSounds.MINOTAUR_HURT.get();
+        return entity_sound.ModSounds.MUMMY_HURT.get();
     }
 
 

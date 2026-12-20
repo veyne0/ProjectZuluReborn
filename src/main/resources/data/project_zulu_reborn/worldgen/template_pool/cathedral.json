@@ -1,13 +1,14 @@
 {
+  "name": "project_zulu_reborn:cathedral",
   "fallback": "minecraft:empty",
   "elements": [
     {
       "weight": 1,
       "element": {
+        "element_type": "minecraft:single_pool_element",
         "location": "project_zulu_reborn:cathedral",
         "processors": "minecraft:empty",
-        "projection": "rigid",
-        "element_type": "minecraft:single_pool_element"
+        "projection": "rigid"
       }
     }
   ]

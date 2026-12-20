@@ -11,7 +11,7 @@ public class entity_attribute {
         event.put(entity_register.MUMMY.get(), mummy.createAttributes().build());
         event.put(entity_register.BOX_MONSTER.get(), box_monster.createAttributes().build());
         event.put(entity_register.HAUNTED_ARMOR.get(), Haunted_Armor.createAttributes().build());
-        event.put(entity_register.MINOTAUR.get(), Haunted_Armor.createAttributes().build());
+        event.put(entity_register.MINOTAUR.get(), Minotaur.createAttributes().build());
 
     }
 
