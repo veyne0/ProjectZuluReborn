@@ -8,10 +8,11 @@ license="${mod_license}"
 modId="${mod_id}"
 version="${mod_version}"
 displayName="${mod_name}"
-#authors=""
+authors="${mod_authors}"
 #logoFile="project_zulu_reborn.png"
 description='''
-Project Zulu: Reborn - NeoForge 1.21.1 mod.
+Project Zulu: Reborn - an unofficial NeoForge 1.21.1 port of Project Zulu.
+Original Project Zulu by Tarion and Crudedragos, licensed under Apache-2.0.
 '''
 
 [[dependencies.${mod_id}]]
